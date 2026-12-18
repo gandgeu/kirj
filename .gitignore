@@ -1,0 +1,6 @@
+.wrangler/
+.dev.vars
+node_modules/
+*.log
+# اسکریپت‌های دیپلوی شخصی؛ جزو ریپوی عمومی نیستند
+scripts/
